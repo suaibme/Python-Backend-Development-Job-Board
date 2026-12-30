@@ -9,17 +9,17 @@
         height: 100px;
         width: 100%;
         object-fit: cover;
+        margin-bottom: 20px;
       }
     </style>
     <title> Remote Python Backend Development Jobs</title>
   </head>
   <body>
+    {% include "nav.html" %}
     <div class="container">
-    <h1 class="text-center mt=10 mb-4"> Python Backend Developer Jobs</h1>
     <img class="img-fluid" id="banner" src="{{ url_for('static', filename='banner.jpg') }}" alt="Banner">
-    <h2 class="text-center mt-2 mb-4">About Us</h2>
     <p class="text-center">
-      Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since 1966, when designers at Letraset and James Mosley, the librarian at St Bride Printing Library in London, took a 1914 Cicero translation and scrambled it to make dummy text for Letraset's Body Type sheets. It has survived not only many decades, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised thanks to these sheets and more recently with desktop publishing software like Aldus PageMaker and Microsoft Word including versions of Lorem Ipsum.
+      Find your next opportunity in Python backend development. Explore remote and on-site jobs in Python, Django, API development and backend engineering from companies looking for talented developers.
     </p>
     <h2 class="text-center mt-2 mb-4"> Open Positions</h2>
 
@@ -32,8 +32,8 @@
      <div class="text-center">
       <button type="button" class="btn btn-primary btn-lg">Contact Us</button>
      </div>
-      </p class="text-center" >Copyright 2026, PBDJ</P>
      </div>
     </div>
+  {% include "footer.html" %}
   </body>
 </html>
